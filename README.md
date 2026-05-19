@@ -609,22 +609,4 @@ ShelfSwap differs from general second-hand apps because it focuses on:
 - Zeynep Özeren / Presentation & Communication Lead
 - Zeynep Pelin Turhan / Documentation & Submission Lead
 
-## Step 4 Backend Checklist
 
-This version uses Firebase Authentication, Cloud Firestore, Provider/ChangeNotifier, Firestore streams, and SharedPreferences.
-
-Before the demo/submission, make sure the Firestore rules in `firestore.rules` are deployed:
-
-```bash
-firebase deploy --only firestore:rules
-```
-
-Demo flow to show:
-
-1. Sign up with email/password and username.
-2. Log out and log back in.
-3. Add a listing.
-4. Edit and delete your own listing.
-5. Add/remove favorite.
-6. Send a swap request from another account and accept/decline it from the owner account.
-7. Toggle Dark Mode, close/reopen the app, and show that the preference is restored.
