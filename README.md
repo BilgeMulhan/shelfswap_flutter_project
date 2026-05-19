@@ -543,16 +543,6 @@ Possible future improvements:
 
 ---
 
-## License
-
-This project was developed for educational purposes as part of the CS310 Mobile Application Development course.
-
-README’yi yapıştırdıktan sonra terminalde:
-
-git add README.md
-git commit -m "Update final README"
-git push
-
 ## Core Features
 
 1. User registration and login
@@ -589,16 +579,6 @@ ShelfSwap differs from general second-hand apps because it focuses on:
 - Categories
 - SwapRequests
 - Favorites
-
-## Technologies
-
-- Flutter
-- Dart
-- Firebase Authentication
-- Cloud Firestore
-- Provider
-- SharedPreferences
-- GitHub for version control
 
 ## Team Members
 
