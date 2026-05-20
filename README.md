@@ -455,10 +455,9 @@ flutter run
 ```
 
 ---
-
 ## Testing Instructions
 
-The final project should include at least:
+The final project includes:
 
 - One meaningful unit test
 - One meaningful widget test
@@ -473,13 +472,11 @@ Example test coverage:
 
 ```text
 Unit Test:
-Tests model or validation logic.
+The unit test validates RequestItem model behavior, including sender name generation and request time display.
 
 Widget Test:
-Tests whether important UI components render correctly, such as Sign In fields, Remember Me checkbox, and Continue button.
+The widget test validates that RequestCard correctly renders request information, including item title, sender email, location, message, status, and action buttons.
 ```
-
----
 
 ## Demo Flow
 
