@@ -72,20 +72,27 @@ class ListingCard extends StatelessWidget {
                             height: imageSize,
                             fit: BoxFit.cover,
                           )
-                        : Image.asset(
-                            item.imageUrl,
-                            width: imageSize,
-                            height: imageSize,
-                            fit: BoxFit.cover,
-                            errorBuilder: (context, error, stackTrace) {
-                              return Container(
+                        : item.imageUrl.isNotEmpty
+                            ? Image.asset(
+                                item.imageUrl,
+                                width: imageSize,
+                                height: imageSize,
+                                fit: BoxFit.cover,
+                                errorBuilder: (context, error, stackTrace) {
+                                  return Container(
+                                    width: imageSize,
+                                    height: imageSize,
+                                    color: Colors.grey.shade200,
+                                    child: const Icon(Icons.image_not_supported),
+                                  );
+                                },
+                              )
+                            : Container(
                                 width: imageSize,
                                 height: imageSize,
                                 color: Colors.grey.shade200,
                                 child: const Icon(Icons.image_not_supported),
-                              );
-                            },
-                          ),
+                              ),
               ),
               const SizedBox(width: 12),
               Expanded(
@@ -95,6 +102,8 @@ class ListingCard extends StatelessWidget {
                     Text(
                       item.title,
                       style: AppTextStyles.sectionTitle.copyWith(fontSize: 16),
+                      maxLines: 1,
+                      overflow: TextOverflow.ellipsis,
                     ),
                     const SizedBox(height: 4),
                     Text('Condition: ${item.condition.isNotEmpty ? item.condition : 'Unknown'}'),

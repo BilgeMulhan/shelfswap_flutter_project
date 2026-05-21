@@ -119,7 +119,7 @@ class _SignInScreenState extends State<SignInScreen> {
       ScaffoldMessenger.of(context).showSnackBar(
         SnackBar(
           content: Text(
-            authProvider.errorMessage ?? 'Giriş başarısız.',
+            authProvider.errorMessage ?? 'Sign in failed.',
           ),
           backgroundColor: Colors.red,
         ),
