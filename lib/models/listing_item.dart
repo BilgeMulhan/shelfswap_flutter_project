@@ -25,6 +25,25 @@ class ListingItem {
     required this.updatedAt,
   });
 
+  factory ListingItem.fromMap(Map<String, dynamic> map, String id) {
+    return ListingItem(
+      id: id,
+      title: map['title']?.toString() ?? '',
+      condition: map['condition']?.toString() ?? '',
+      location: map['location']?.toString() ?? '',
+      imageUrl: map['imageUrl']?.toString() ?? '',
+      description: map['description']?.toString() ?? '',
+      category: map['category']?.toString() ?? '',
+      userId: map['userId']?.toString() ?? '',
+      createdAt: map['createdAt'] is Timestamp 
+          ? (map['createdAt'] as Timestamp).toDate() 
+          : DateTime.now(),
+      updatedAt: map['updatedAt'] is Timestamp 
+          ? (map['updatedAt'] as Timestamp).toDate() 
+          : DateTime.now(),
+    );
+  }
+
   factory ListingItem.fromFirestore(Map<String, dynamic> data, String id) {
     return ListingItem(
       id: id,

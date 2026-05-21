@@ -25,6 +25,23 @@ class RequestItem {
     required this.createdAt,
   });
 
+  factory RequestItem.fromMap(Map<String, dynamic> map, String id) {
+    return RequestItem(
+      id: id,
+      senderId: map['senderId']?.toString() ?? '',
+      senderEmail: map['senderEmail']?.toString() ?? '',
+      receiverId: map['receiverId']?.toString() ?? '',
+      itemId: map['itemId']?.toString() ?? '',
+      itemTitle: map['itemTitle']?.toString() ?? '',
+      location: map['location']?.toString() ?? '',
+      message: map['message']?.toString() ?? '',
+      status: map['status']?.toString() ?? 'pending',
+      createdAt: map['createdAt'] is Timestamp 
+          ? (map['createdAt'] as Timestamp).toDate() 
+          : DateTime.now(),
+    );
+  }
+
   factory RequestItem.fromFirestore(Map<String, dynamic> data, String id) {
     return RequestItem(
       id: id,
