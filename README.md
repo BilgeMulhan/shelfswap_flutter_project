@@ -578,6 +578,12 @@ The report includes:
 
 •	Supported the planning process of the project’s design and features.
 
+•	Refactored the application's core architecture by extracting reusable UI components (EmptyStateWidget, CustomLoading) and centralizing validation logic.
+
+•	Implemented robust error handling mechanisms across backend services and enhanced null-safety in data models.
+
+•	Executed comprehensive code formatting and structural health checks across the entire codebase.
+
 ## Asmin Aslan — Testing & Quality Assurance Lead
 ## Contributions:
 •	Quality assurance review 
