@@ -61,20 +61,28 @@ class ListingsService {
     String listingId,
     Map<String, dynamic> updates,
   ) async {
-    final safeUpdates = Map<String, dynamic>.from(updates)
-      ..remove('id')
-      ..remove('userId')
-      ..remove('createdBy')
-      ..remove('createdAt');
+    try {
+      final safeUpdates = Map<String, dynamic>.from(updates)
+        ..remove('id')
+        ..remove('userId')
+        ..remove('createdBy')
+        ..remove('createdAt');
 
-    await _firestore.collection('listings').doc(listingId).update({
-      ...safeUpdates,
-      'updatedAt': Timestamp.now(),
-    });
+      await _firestore.collection('listings').doc(listingId).update({
+        ...safeUpdates,
+        'updatedAt': Timestamp.now(),
+      });
+    } catch (e) {
+      throw Exception('Failed to update listing: $e');
+    }
   }
 
   Future<void> deleteListing(String listingId) async {
-    await _firestore.collection('listings').doc(listingId).delete();
+    try {
+      await _firestore.collection('listings').doc(listingId).delete();
+    } catch (e) {
+      throw Exception('Failed to delete listing: $e');
+    }
   }
 
   Future<ListingItem?> getListing(String listingId) async {
