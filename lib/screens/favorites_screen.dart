@@ -95,10 +95,25 @@ class _FavoritesScreenState extends State<FavoritesScreen> {
                   Expanded(
                     child: favoriteItems.isEmpty
                         ? Center(
-                            child: Text(
-                              _searchQuery.trim().isEmpty
-                                  ? 'No favorite items yet'
-                                  : 'No matching favorite items found',
+                            child: Column(
+                              mainAxisAlignment: MainAxisAlignment.center,
+                              children: [
+                                Icon(
+                                  Icons.favorite_border,
+                                  size: 64,
+                                  color: Colors.grey.shade400,
+                                ),
+                                const SizedBox(height: 16),
+                                Text(
+                                  _searchQuery.trim().isEmpty
+                                      ? 'No favorite items yet'
+                                      : 'No matching favorite items found',
+                                  style: TextStyle(
+                                    fontSize: 16,
+                                    color: Colors.grey.shade600,
+                                  ),
+                                ),
+                              ],
                             ),
                           )
                         : ListView.builder(

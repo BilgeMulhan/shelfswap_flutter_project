@@ -77,10 +77,25 @@ class _RequestsScreenState extends State<RequestsScreen>
 
         if (requests.isEmpty) {
           return Center(
-            child: Text(
-              _searchQuery.trim().isEmpty
-                  ? 'No requests yet'
-                  : 'No matching requests found',
+            child: Column(
+              mainAxisAlignment: MainAxisAlignment.center,
+              children: [
+                Icon(
+                  Icons.inbox_outlined,
+                  size: 64,
+                  color: Colors.grey.shade400,
+                ),
+                const SizedBox(height: 16),
+                Text(
+                  _searchQuery.trim().isEmpty
+                      ? 'No requests yet'
+                      : 'No matching requests found',
+                  style: TextStyle(
+                    fontSize: 16,
+                    color: Colors.grey.shade600,
+                  ),
+                ),
+              ],
             ),
           );
         }
@@ -105,6 +120,11 @@ class _RequestsScreenState extends State<RequestsScreen>
                           request.id,
                           'accepted',
                         );
+                        if (context.mounted) {
+                          ScaffoldMessenger.of(context).showSnackBar(
+                            const SnackBar(content: Text('Request accepted successfully')),
+                          );
+                        }
                       }
                     : null,
                 onDecline: showActions
@@ -113,6 +133,11 @@ class _RequestsScreenState extends State<RequestsScreen>
                           request.id,
                           'declined',
                         );
+                        if (context.mounted) {
+                          ScaffoldMessenger.of(context).showSnackBar(
+                            const SnackBar(content: Text('Request declined successfully')),
+                          );
+                        }
                       }
                     : null,
               ),

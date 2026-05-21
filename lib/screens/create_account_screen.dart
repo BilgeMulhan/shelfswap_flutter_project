@@ -45,7 +45,7 @@ class _CreateAccountScreenState extends State<CreateAccountScreen> {
     } else {
       ScaffoldMessenger.of(context).showSnackBar(
         SnackBar(
-          content: Text(authProvider.errorMessage ?? 'Kayıt başarısız.'),
+          content: Text(authProvider.errorMessage ?? 'Sign up failed.'),
           backgroundColor: Colors.red,
         ),
       );
