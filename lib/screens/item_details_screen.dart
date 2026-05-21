@@ -192,7 +192,6 @@ class _ItemDetailsScreenState extends State<ItemDetailsScreen> {
               const SizedBox(height: 4),
               Text(displayDescription),
               const SizedBox(height: 20),
-
               if (currentUser != null && item != null)
                 Consumer<ListingsProvider>(
                   builder: (consumerContext, listingsProvider, child) {
@@ -206,8 +205,7 @@ class _ItemDetailsScreenState extends State<ItemDetailsScreen> {
                               ScaffoldMessenger.of(consumerContext);
                           final wasFavorite = isFavorite;
 
-                          final success =
-                              await listingsProvider.toggleFavorite(
+                          final success = await listingsProvider.toggleFavorite(
                             currentUser.uid,
                             item.id,
                           );
@@ -225,9 +223,7 @@ class _ItemDetailsScreenState extends State<ItemDetailsScreen> {
                           );
                         },
                         icon: Icon(
-                          isFavorite
-                              ? Icons.favorite
-                              : Icons.favorite_border,
+                          isFavorite ? Icons.favorite : Icons.favorite_border,
                         ),
                         label: Text(
                           isFavorite
@@ -238,19 +234,16 @@ class _ItemDetailsScreenState extends State<ItemDetailsScreen> {
                     );
                   },
                 ),
-
               if (currentUser == null)
                 const Center(
                   child: Text(
                     'Please log in to add favorites or send requests.',
                   ),
                 ),
-
               if (isOwnItem)
                 const Center(
                   child: Text('This is your own listing.'),
                 ),
-
               if (canSendRequest) ...[
                 const SizedBox(height: 12),
                 TextField(
@@ -265,9 +258,7 @@ class _ItemDetailsScreenState extends State<ItemDetailsScreen> {
                 ),
                 const SizedBox(height: 12),
                 PrimaryButton(
-                  text: _isSendingRequest
-                      ? 'Sending...'
-                      : 'Send Swap Request',
+                  text: _isSendingRequest ? 'Sending...' : 'Send Swap Request',
                   onPressed: () {
                     if (_isSendingRequest) return;
                     _sendSwapRequest(currentUser, item);

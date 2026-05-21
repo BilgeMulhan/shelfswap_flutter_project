@@ -70,20 +70,14 @@ class _ProfileScreenState extends State<ProfileScreen> {
                 radius: 42,
                 backgroundColor: Colors.grey,
               ),
-
               const SizedBox(height: 12),
-
               Text(
                 userName,
                 style: AppTextStyles.sectionTitle.copyWith(fontSize: 20),
               ),
-
               const SizedBox(height: 4),
-
               Text(userEmail),
-
               const SizedBox(height: 24),
-
               ListTile(
                 leading: const Icon(Icons.edit),
                 title: const Text('Edit Profile'),
@@ -92,7 +86,6 @@ class _ProfileScreenState extends State<ProfileScreen> {
                   AppRoutes.editProfile,
                 ),
               ),
-
               ListTile(
                 leading: const Icon(Icons.inventory_2_outlined),
                 title: const Text('Items'),
@@ -104,7 +97,6 @@ class _ProfileScreenState extends State<ProfileScreen> {
                   AppRoutes.myListings,
                 ),
               ),
-
               ListTile(
                 leading: const Icon(Icons.chat_bubble_outline),
                 title: const Text('Requests'),
@@ -116,7 +108,6 @@ class _ProfileScreenState extends State<ProfileScreen> {
                   AppRoutes.requests,
                 ),
               ),
-
               ListTile(
                 leading: const Icon(Icons.favorite_border),
                 title: const Text('Favorites'),
@@ -125,7 +116,6 @@ class _ProfileScreenState extends State<ProfileScreen> {
                   AppRoutes.favorites,
                 ),
               ),
-
               SwitchListTile(
                 secondary: const Icon(Icons.dark_mode_outlined),
                 title: const Text('Dark Mode'),
@@ -134,9 +124,7 @@ class _ProfileScreenState extends State<ProfileScreen> {
                   themeProvider.toggleTheme(value);
                 },
               ),
-
               const SizedBox(height: 12),
-
               ListTile(
                 leading: const Icon(Icons.logout),
                 title: const Text('Logout'),

@@ -35,11 +35,11 @@ class ListingItem {
       description: map['description']?.toString() ?? '',
       category: map['category']?.toString() ?? '',
       userId: map['userId']?.toString() ?? '',
-      createdAt: map['createdAt'] is Timestamp 
-          ? (map['createdAt'] as Timestamp).toDate() 
+      createdAt: map['createdAt'] is Timestamp
+          ? (map['createdAt'] as Timestamp).toDate()
           : DateTime.now(),
-      updatedAt: map['updatedAt'] is Timestamp 
-          ? (map['updatedAt'] as Timestamp).toDate() 
+      updatedAt: map['updatedAt'] is Timestamp
+          ? (map['updatedAt'] as Timestamp).toDate()
           : DateTime.now(),
     );
   }

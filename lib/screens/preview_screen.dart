@@ -30,18 +30,26 @@ class PreviewScreen extends StatelessWidget {
               const SizedBox(height: 16),
               const Text('Calculus Book', style: AppTextStyles.title),
               const SizedBox(height: 16),
-              const Align(alignment: Alignment.centerLeft, child: Text('Description:')),
+              const Align(
+                  alignment: Alignment.centerLeft, child: Text('Description:')),
               const SizedBox(height: 4),
               const Align(
                 alignment: Alignment.centerLeft,
-                child: Text('Introduction to Calculus textbook. Used but in very good condition. No missing pages.'),
+                child: Text(
+                    'Introduction to Calculus textbook. Used but in very good condition. No missing pages.'),
               ),
               const SizedBox(height: 12),
-              const Align(alignment: Alignment.centerLeft, child: Text('Condition: Used')),
+              const Align(
+                  alignment: Alignment.centerLeft,
+                  child: Text('Condition: Used')),
               const SizedBox(height: 6),
-              const Align(alignment: Alignment.centerLeft, child: Text('Category: Textbooks')),
+              const Align(
+                  alignment: Alignment.centerLeft,
+                  child: Text('Category: Textbooks')),
               const SizedBox(height: 6),
-              const Align(alignment: Alignment.centerLeft, child: Text('Location: Sabanci University')),
+              const Align(
+                  alignment: Alignment.centerLeft,
+                  child: Text('Location: Sabanci University')),
               const SizedBox(height: 20),
               Row(
                 children: [
@@ -60,7 +68,8 @@ class PreviewScreen extends StatelessWidget {
                           context: context,
                           builder: (context) => AlertDialog(
                             title: const Text('Published'),
-                            content: const Text('Your listing has been published successfully.'),
+                            content: const Text(
+                                'Your listing has been published successfully.'),
                             actions: [
                               TextButton(
                                 onPressed: () {

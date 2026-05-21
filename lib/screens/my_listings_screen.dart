@@ -125,9 +125,7 @@ class _MyListingsScreenState extends State<MyListingsScreen> {
                         ),
                       ],
                     ),
-
                     const SizedBox(height: 16),
-
                     Expanded(
                       child: StreamBuilder<List<ListingItem>>(
                         stream: _listingsService.getUserListings(user.uid),

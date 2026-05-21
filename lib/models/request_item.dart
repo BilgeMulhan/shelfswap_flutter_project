@@ -36,8 +36,8 @@ class RequestItem {
       location: map['location']?.toString() ?? '',
       message: map['message']?.toString() ?? '',
       status: map['status']?.toString() ?? 'pending',
-      createdAt: map['createdAt'] is Timestamp 
-          ? (map['createdAt'] as Timestamp).toDate() 
+      createdAt: map['createdAt'] is Timestamp
+          ? (map['createdAt'] as Timestamp).toDate()
           : DateTime.now(),
     );
   }

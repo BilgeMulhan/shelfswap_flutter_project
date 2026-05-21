@@ -83,7 +83,8 @@ class ListingCard extends StatelessWidget {
                                     width: imageSize,
                                     height: imageSize,
                                     color: Colors.grey.shade200,
-                                    child: const Icon(Icons.image_not_supported),
+                                    child:
+                                        const Icon(Icons.image_not_supported),
                                   );
                                 },
                               )
@@ -106,8 +107,10 @@ class ListingCard extends StatelessWidget {
                       overflow: TextOverflow.ellipsis,
                     ),
                     const SizedBox(height: 4),
-                    Text('Condition: ${item.condition.isNotEmpty ? item.condition : 'Unknown'}'),
-                    Text('Location: ${item.location.isNotEmpty ? item.location : 'Unknown'}'),
+                    Text(
+                        'Condition: ${item.condition.isNotEmpty ? item.condition : 'Unknown'}'),
+                    Text(
+                        'Location: ${item.location.isNotEmpty ? item.location : 'Unknown'}'),
                   ],
                 ),
               ),
@@ -133,7 +136,7 @@ class ListingCard extends StatelessWidget {
                         isFavorite ? Icons.favorite : Icons.favorite_border,
                         color: isFavorite ? AppColors.danger : Colors.grey,
                       ),
-                    ),  
+                    ),
                 ],
               ),
             ],

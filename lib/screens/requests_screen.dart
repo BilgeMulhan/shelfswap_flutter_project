@@ -109,7 +109,8 @@ class _RequestsScreenState extends State<RequestsScreen>
                         );
                         if (context.mounted) {
                           ScaffoldMessenger.of(context).showSnackBar(
-                            const SnackBar(content: Text('Request accepted successfully')),
+                            const SnackBar(
+                                content: Text('Request accepted successfully')),
                           );
                         }
                       }
@@ -122,7 +123,8 @@ class _RequestsScreenState extends State<RequestsScreen>
                         );
                         if (context.mounted) {
                           ScaffoldMessenger.of(context).showSnackBar(
-                            const SnackBar(content: Text('Request declined successfully')),
+                            const SnackBar(
+                                content: Text('Request declined successfully')),
                           );
                         }
                       }
@@ -173,9 +175,7 @@ class _RequestsScreenState extends State<RequestsScreen>
                         ),
                       ),
                     ),
-
                     const SizedBox(height: 16),
-
                     Expanded(
                       child: TabBarView(
                         controller: _tabController,

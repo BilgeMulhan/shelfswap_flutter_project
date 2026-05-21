@@ -70,9 +70,7 @@ class RequestCard extends StatelessWidget {
                 const SizedBox(width: 4),
                 Expanded(
                   child: Text(
-                    request.location.isEmpty
-                        ? 'No location'
-                        : request.location,
+                    request.location.isEmpty ? 'No location' : request.location,
                   ),
                 ),
               ],

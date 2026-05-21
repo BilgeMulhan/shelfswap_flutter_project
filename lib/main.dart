@@ -86,7 +86,8 @@ class ShelfSwapApp extends StatelessWidget {
                   shape: RoundedRectangleBorder(
                     borderRadius: BorderRadius.circular(10),
                   ),
-                  padding: const EdgeInsets.symmetric(horizontal: 16, vertical: 12),
+                  padding:
+                      const EdgeInsets.symmetric(horizontal: 16, vertical: 12),
                 ),
               ),
               textButtonTheme: TextButtonThemeData(
@@ -106,21 +107,18 @@ class ShelfSwapApp extends StatelessWidget {
               ),
               useMaterial3: true,
             ),
-            themeMode: themeProvider.isDarkMode
-                ? ThemeMode.dark
-                : ThemeMode.light,
+            themeMode:
+                themeProvider.isDarkMode ? ThemeMode.dark : ThemeMode.light,
 
             // AuthGate checks whether the user is logged in or logged out.
             home: const AuthGate(),
 
             routes: {
               AppRoutes.home: (context) => const MainScreen(),
-              AppRoutes.createAccount: (context) =>
-                  const CreateAccountScreen(),
+              AppRoutes.createAccount: (context) => const CreateAccountScreen(),
               AppRoutes.signIn: (context) => const SignInScreen(),
               AppRoutes.profile: (context) => const ProfileScreen(),
-              AppRoutes.editProfile: (context) =>
-                  const EditProfileScreen(),
+              AppRoutes.editProfile: (context) => const EditProfileScreen(),
               AppRoutes.itemDetails: (context) {
                 final args = ModalRoute.of(context)!.settings.arguments;
 
@@ -137,8 +135,7 @@ class ShelfSwapApp extends StatelessWidget {
               },
               AppRoutes.preview: (context) => const PreviewScreen(),
               AppRoutes.requests: (context) => const RequestsScreen(),
-              AppRoutes.requestChat: (context) =>
-                  const RequestChatScreen(),
+              AppRoutes.requestChat: (context) => const RequestChatScreen(),
             },
           );
         },

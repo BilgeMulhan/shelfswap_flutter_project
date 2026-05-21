@@ -10,10 +10,21 @@ class RequestChatScreen extends StatelessWidget {
     final screenWidth = MediaQuery.of(context).size.width;
     final bubbleMaxWidth = screenWidth * 0.7;
     final messages = [
-      {'text': 'Hey! I saw you are interested in swapping for my Calculus book.', 'isMe': false},
+      {
+        'text':
+            'Hey! I saw you are interested in swapping for my Calculus book.',
+        'isMe': false
+      },
       {'text': 'Yes! I can swap it with a pair of headphones.', 'isMe': true},
-      {'text': 'Sounds great! When and where would be a good time for us to meet?', 'isMe': false},
-      {'text': 'How about tomorrow around noon by the campus library?', 'isMe': true},
+      {
+        'text':
+            'Sounds great! When and where would be a good time for us to meet?',
+        'isMe': false
+      },
+      {
+        'text': 'How about tomorrow around noon by the campus library?',
+        'isMe': true
+      },
       {'text': 'Perfect! See you there tomorrow at noon.', 'isMe': false},
     ];
 
@@ -31,7 +42,9 @@ class RequestChatScreen extends StatelessWidget {
                   Column(
                     crossAxisAlignment: CrossAxisAlignment.start,
                     children: [
-                      Text('Ahmet Y.', style: AppTextStyles.sectionTitle.copyWith(fontSize: 16)),
+                      Text('Ahmet Y.',
+                          style: AppTextStyles.sectionTitle
+                              .copyWith(fontSize: 16)),
                       const Text('Calculus Book'),
                       const Text('Campus Dorm'),
                     ],
@@ -47,13 +60,15 @@ class RequestChatScreen extends StatelessWidget {
                   final message = messages[index];
                   final isMe = message['isMe'] as bool;
                   return Align(
-                    alignment: isMe ? Alignment.centerRight : Alignment.centerLeft,
+                    alignment:
+                        isMe ? Alignment.centerRight : Alignment.centerLeft,
                     child: Container(
                       margin: const EdgeInsets.only(bottom: 10),
                       padding: const EdgeInsets.all(12),
                       constraints: BoxConstraints(maxWidth: bubbleMaxWidth),
                       decoration: BoxDecoration(
-                        color: isMe ? Colors.blue.shade100 : Colors.grey.shade200,
+                        color:
+                            isMe ? Colors.blue.shade100 : Colors.grey.shade200,
                         borderRadius: BorderRadius.circular(12),
                       ),
                       child: Text(message['text'] as String),
@@ -70,7 +85,8 @@ class RequestChatScreen extends StatelessWidget {
                     child: TextField(
                       decoration: InputDecoration(
                         hintText: 'Type a message...',
-                        border: OutlineInputBorder(borderRadius: BorderRadius.circular(30)),
+                        border: OutlineInputBorder(
+                            borderRadius: BorderRadius.circular(30)),
                       ),
                     ),
                   ),

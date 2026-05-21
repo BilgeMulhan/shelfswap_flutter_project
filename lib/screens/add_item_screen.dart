@@ -79,7 +79,8 @@ class _AddItemScreenState extends State<AddItemScreen> {
     final imageSizeBytes = utf8.encode(imageData).length;
 
     if (imageSizeBytes > 500000) {
-      throw Exception('Image is still too large. Please choose a smaller image.');
+      throw Exception(
+          'Image is still too large. Please choose a smaller image.');
     }
 
     return imageData;
