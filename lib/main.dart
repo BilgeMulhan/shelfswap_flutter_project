@@ -10,6 +10,7 @@ import 'providers/listings_provider.dart';
 import 'providers/requests_provider.dart';
 import 'providers/theme_provider.dart';
 
+import 'screens/splash_screen.dart';
 import 'utils/app_colors.dart';
 import 'utils/app_routes.dart';
 
@@ -71,6 +72,28 @@ class ShelfSwapApp extends StatelessWidget {
               scaffoldBackgroundColor: AppColors.background,
               textTheme: GoogleFonts.poppinsTextTheme(),
               useMaterial3: true,
+              appBarTheme: const AppBarTheme(
+                backgroundColor: AppColors.primary,
+                foregroundColor: Colors.white,
+                elevation: 0,
+                centerTitle: true,
+                iconTheme: IconThemeData(color: Colors.white),
+              ),
+              elevatedButtonTheme: ElevatedButtonThemeData(
+                style: ElevatedButton.styleFrom(
+                  backgroundColor: AppColors.primary,
+                  foregroundColor: Colors.white,
+                  shape: RoundedRectangleBorder(
+                    borderRadius: BorderRadius.circular(10),
+                  ),
+                  padding: const EdgeInsets.symmetric(horizontal: 16, vertical: 12),
+                ),
+              ),
+              textButtonTheme: TextButtonThemeData(
+                style: TextButton.styleFrom(
+                  foregroundColor: AppColors.primary,
+                ),
+              ),
             ),
             darkTheme: ThemeData(
               colorScheme: ColorScheme.fromSeed(
