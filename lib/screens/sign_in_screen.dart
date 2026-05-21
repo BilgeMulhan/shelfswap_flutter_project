@@ -6,6 +6,7 @@ import '../providers/auth_provider.dart';
 import '../utils/app_paddings.dart';
 import '../utils/app_routes.dart';
 import '../utils/app_text_styles.dart';
+import '../utils/validators.dart';
 import '../widgets/custom_text_field.dart';
 import '../widgets/primary_button.dart';
 
@@ -69,29 +70,7 @@ class _SignInScreenState extends State<SignInScreen> {
     }
   }
 
-  String? _validateEmail(String? value) {
-    if (value == null || value.trim().isEmpty) {
-      return 'Email is required';
-    }
-
-    if (!value.contains('@')) {
-      return 'Enter a valid email';
-    }
-
-    return null;
-  }
-
-  String? _validatePassword(String? value) {
-    if (value == null || value.isEmpty) {
-      return 'Password is required';
-    }
-
-    if (value.length < 6) {
-      return 'Password must be at least 6 characters';
-    }
-
-    return null;
-  }
+  // Validation is now handled by the generic Validators utility class
 
   Future<void> _submit() async {
     if (!_formKey.currentState!.validate()) return;
@@ -159,7 +138,7 @@ class _SignInScreenState extends State<SignInScreen> {
                   controller: _emailController,
                   hintText: 'Enter your university email',
                   icon: Icons.email_outlined,
-                  validator: _validateEmail,
+                  validator: Validators.validateEmail,
                 ),
                 const SizedBox(height: 12),
                 CustomTextField(
@@ -167,7 +146,7 @@ class _SignInScreenState extends State<SignInScreen> {
                   hintText: 'Enter your password',
                   icon: Icons.lock_outline,
                   obscureText: true,
-                  validator: _validatePassword,
+                  validator: Validators.validatePassword,
                 ),
                 const SizedBox(height: 8),
                 Row(

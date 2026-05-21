@@ -4,6 +4,7 @@ import '../providers/auth_provider.dart';
 import '../utils/app_paddings.dart';
 import '../utils/app_routes.dart';
 import '../utils/app_text_styles.dart';
+import '../utils/validators.dart';
 import '../widgets/custom_text_field.dart';
 import '../widgets/primary_button.dart';
 
@@ -78,25 +79,14 @@ class _CreateAccountScreenState extends State<CreateAccountScreen> {
                   controller: _emailController,
                   hintText: 'Enter your university email',
                   icon: Icons.email_outlined,
-                  validator: (value) {
-                    if (value == null || value.trim().isEmpty) {
-                      return 'Email is required';
-                    }
-                    if (!value.contains('@')) return 'Enter a valid email';
-                    return null;
-                  },
+                  validator: Validators.validateEmail,
                 ),
                 const SizedBox(height: 12),
                 CustomTextField(
                   controller: _usernameController,
                   hintText: 'Enter your username',
                   icon: Icons.person_outline,
-                  validator: (value) {
-                    if (value == null || value.trim().isEmpty) {
-                      return 'Username is required';
-                    }
-                    return null;
-                  },
+                  validator: Validators.validateUsername,
                 ),
                 const SizedBox(height: 12),
                 CustomTextField(
@@ -104,15 +94,7 @@ class _CreateAccountScreenState extends State<CreateAccountScreen> {
                   hintText: 'Enter your password',
                   icon: Icons.lock_outline,
                   obscureText: true,
-                  validator: (value) {
-                    if (value == null || value.isEmpty) {
-                      return 'Password is required';
-                    }
-                    if (value.length < 6) {
-                      return 'Password must be at least 6 characters';
-                    }
-                    return null;
-                  },
+                  validator: Validators.validatePassword,
                 ),
                 const SizedBox(height: 20),
                 isLoading
