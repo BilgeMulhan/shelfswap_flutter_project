@@ -478,6 +478,8 @@ Widget Test:
 The widget test validates that RequestCard correctly renders request information, including item title, sender email, location, message, status, and action buttons.
 ```
 
+---
+
 ## Demo Flow
 
 Recommended demo flow:
