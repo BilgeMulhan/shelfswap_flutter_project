@@ -522,16 +522,11 @@ https://github.com/BilgeMulhan/ShelfSwap-CS310-Project
 Demo video link:
 
 ```text
-PASTE_VIDEO_LINK_HERE
-```
-
-Make sure the video link is accessible before submission.
+https://drive.google.com/file/d/1d6EFnw2GUqK3ODKghwcNH83WRUadGHuF/view?usp=sharing
 
 ---
 
 ## Final Report
-
-The final PDF report is submitted through SUCourse.
 
 The report includes:
 
@@ -546,6 +541,62 @@ The report includes:
 - Individual contributions
 - GitHub repository link
 - Demo video link
+
+---
+
+## Individual Contributions
+
+# Bilge Mulhan — Integration & Repository Lead
+# Contributions:
+•	Firebase integration support 
+•	README/report review 
+•	GitHub commits and merge conflict resolution 
+•	Authentication state control
+•	Remember Me/ Dark Mode/ AuthGate and StreamBuilder fetching implementation 
+•	Shared styles and responsive layout fixes 
+•	UI responsive fixes merge 
+•	Dynamic favorites, requests, profile and search implementation 
+•	Final unit and widget tests
+
+# Merve Gün — Project Coordinator
+# Contributions:
+•	Coordinated project planning and task distribution.
+•	Supported team communication and organization. 
+•	Reviewed and adjusted the app user flow between screens.
+•	Supported the planning process of the project’s design and features.
+
+# Asmin Aslan — Testing & Quality Assurance Lead
+# Contributions:
+•	Quality assurance review 
+•	Add Firebase Authentication with AuthService and AuthProvider 
+•	Add Firebase setup and Provider integration
+•	Supported the planning process of the project’s design and features.
+
+
+# Alper Kaan Gözübüyük — Learning & Research Lead
+# Contributions: - 
+
+# Zeynep Özeren — Presentation & Communication Lead
+# Contributions:
+•	Sign in screen UI and validation 
+•	Create account screen UI and validation 
+•	Placeholder image fixes 
+•	Network image support for macOS 
+•	Dummy data update with network images 
+•	Item detail page adaptive fix 
+•	Home screen and add item connection with Firestore 
+•	My Listings page fix and home screen loading fix 
+•	Profile and requests pages fixed 
+•	Final Demo Video preparation
+
+# Zeynep Pelin Turhan — Documentation & Submission Lead
+# Contributions:
+•	Requests connected to Firebase 
+•	Replace requests with Firebase and implement real request handling 
+•	Profile editing with Firebase 
+•	Save/load bio and name handling 
+•	Fix profile screen bottom navigation, make email read-only, fix logout
+•	Demo video preparation
 
 ---
 
