@@ -5,6 +5,7 @@ import '../utils/app_paddings.dart';
 import '../utils/app_routes.dart';
 import '../utils/app_text_styles.dart';
 import '../utils/validators.dart';
+import '../widgets/custom_loading.dart';
 import '../widgets/custom_text_field.dart';
 import '../widgets/primary_button.dart';
 
@@ -96,9 +97,9 @@ class _CreateAccountScreenState extends State<CreateAccountScreen> {
                   obscureText: true,
                   validator: Validators.validatePassword,
                 ),
-                const SizedBox(height: 20),
+                const SizedBox(height: 24),
                 isLoading
-                    ? const CircularProgressIndicator()
+                    ? const CustomLoading()
                     : PrimaryButton(text: 'Continue', onPressed: _submit),
                 const SizedBox(height: 16),
                 TextButton(

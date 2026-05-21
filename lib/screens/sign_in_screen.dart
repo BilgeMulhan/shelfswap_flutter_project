@@ -7,6 +7,7 @@ import '../utils/app_paddings.dart';
 import '../utils/app_routes.dart';
 import '../utils/app_text_styles.dart';
 import '../utils/validators.dart';
+import '../widgets/custom_loading.dart';
 import '../widgets/custom_text_field.dart';
 import '../widgets/primary_button.dart';
 
@@ -164,9 +165,9 @@ class _SignInScreenState extends State<SignInScreen> {
                     const Text('Remember me'),
                   ],
                 ),
-                const SizedBox(height: 12),
+                const SizedBox(height: 16),
                 isLoading
-                    ? const CircularProgressIndicator()
+                    ? const CustomLoading()
                     : PrimaryButton(
                         text: 'Continue',
                         onPressed: _submit,
