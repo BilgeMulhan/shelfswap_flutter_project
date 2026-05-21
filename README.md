@@ -544,10 +544,10 @@ The report includes:
 
 ---
 
-## Individual Contributions
+### Individual Contributions
 
-# Bilge Mulhan — Integration & Repository Lead
-# Contributions:
+## Bilge Mulhan — Integration & Repository Lead
+## Contributions:
 •	Firebase integration support 
 •	README/report review 
 •	GitHub commits and merge conflict resolution 
@@ -558,26 +558,26 @@ The report includes:
 •	Dynamic favorites, requests, profile and search implementation 
 •	Final unit and widget tests
 
-# Merve Gün — Project Coordinator
-# Contributions:
+## Merve Gün — Project Coordinator
+## Contributions:
 •	Coordinated project planning and task distribution.
 •	Supported team communication and organization. 
 •	Reviewed and adjusted the app user flow between screens.
 •	Supported the planning process of the project’s design and features.
 
-# Asmin Aslan — Testing & Quality Assurance Lead
-# Contributions:
+## Asmin Aslan — Testing & Quality Assurance Lead
+## Contributions:
 •	Quality assurance review 
 •	Add Firebase Authentication with AuthService and AuthProvider 
 •	Add Firebase setup and Provider integration
 •	Supported the planning process of the project’s design and features.
 
 
-# Alper Kaan Gözübüyük — Learning & Research Lead
-# Contributions: - 
+##Alper Kaan Gözübüyük — Learning & Research Lead
+##Contributions: - 
 
-# Zeynep Özeren — Presentation & Communication Lead
-# Contributions:
+## Zeynep Özeren — Presentation & Communication Lead
+## Contributions:
 •	Sign in screen UI and validation 
 •	Create account screen UI and validation 
 •	Placeholder image fixes 
@@ -589,8 +589,8 @@ The report includes:
 •	Profile and requests pages fixed 
 •	Final Demo Video preparation
 
-# Zeynep Pelin Turhan — Documentation & Submission Lead
-# Contributions:
+## Zeynep Pelin Turhan — Documentation & Submission Lead
+## Contributions:
 •	Requests connected to Firebase 
 •	Replace requests with Firebase and implement real request handling 
 •	Profile editing with Firebase 
