@@ -5,6 +5,7 @@ import '../models/listing_item.dart';
 import '../providers/auth_provider.dart';
 import '../providers/listings_provider.dart';
 import '../utils/app_paddings.dart';
+import '../widgets/empty_state_widget.dart';
 import '../widgets/listing_card.dart';
 
 class FavoritesScreen extends StatefulWidget {
@@ -95,25 +96,11 @@ class _FavoritesScreenState extends State<FavoritesScreen> {
                   Expanded(
                     child: favoriteItems.isEmpty
                         ? Center(
-                            child: Column(
-                              mainAxisAlignment: MainAxisAlignment.center,
-                              children: [
-                                Icon(
-                                  Icons.favorite_border,
-                                  size: 64,
-                                  color: Colors.grey.shade400,
-                                ),
-                                const SizedBox(height: 16),
-                                Text(
-                                  _searchQuery.trim().isEmpty
-                                      ? 'No favorite items yet'
-                                      : 'No matching favorite items found',
-                                  style: TextStyle(
-                                    fontSize: 16,
-                                    color: Colors.grey.shade600,
-                                  ),
-                                ),
-                              ],
+                            child: EmptyStateWidget(
+                              icon: Icons.favorite_border,
+                              message: _searchQuery.trim().isEmpty
+                                  ? 'No favorite items yet'
+                                  : 'No matching favorite items found',
                             ),
                           )
                         : ListView.builder(

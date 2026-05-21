@@ -6,6 +6,7 @@ import '../providers/auth_provider.dart';
 import '../services/listings_service.dart';
 import '../utils/app_paddings.dart';
 import '../utils/app_routes.dart';
+import '../widgets/empty_state_widget.dart';
 import '../widgets/listing_card.dart';
 
 class MyListingsScreen extends StatefulWidget {
@@ -155,18 +156,9 @@ class _MyListingsScreenState extends State<MyListingsScreen> {
                               child: Column(
                                 mainAxisAlignment: MainAxisAlignment.center,
                                 children: [
-                                  Icon(
-                                    Icons.inventory_2_outlined,
-                                    size: 64,
-                                    color: Colors.grey.shade400,
-                                  ),
-                                  const SizedBox(height: 16),
-                                  Text(
-                                    'No listings yet',
-                                    style: TextStyle(
-                                      fontSize: 16,
-                                      color: Colors.grey.shade600,
-                                    ),
+                                  const EmptyStateWidget(
+                                    icon: Icons.inventory_2_outlined,
+                                    message: 'No listings yet',
                                   ),
                                   const SizedBox(height: 16),
                                   ElevatedButton(
@@ -182,25 +174,9 @@ class _MyListingsScreenState extends State<MyListingsScreen> {
                           }
 
                           if (filteredListings.isEmpty) {
-                            return Center(
-                              child: Column(
-                                mainAxisAlignment: MainAxisAlignment.center,
-                                children: [
-                                  Icon(
-                                    Icons.search_off,
-                                    size: 64,
-                                    color: Colors.grey.shade400,
-                                  ),
-                                  const SizedBox(height: 16),
-                                  Text(
-                                    'No matching listings found',
-                                    style: TextStyle(
-                                      fontSize: 16,
-                                      color: Colors.grey.shade600,
-                                    ),
-                                  ),
-                                ],
-                              ),
+                            return const EmptyStateWidget(
+                              icon: Icons.search_off,
+                              message: 'No matching listings found',
                             );
                           }
 

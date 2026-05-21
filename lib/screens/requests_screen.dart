@@ -6,6 +6,7 @@ import '../providers/auth_provider.dart';
 import '../services/requests_service.dart';
 import '../utils/app_paddings.dart';
 import '../utils/app_routes.dart';
+import '../widgets/empty_state_widget.dart';
 import '../widgets/request_card.dart';
 
 class RequestsScreen extends StatefulWidget {
@@ -77,25 +78,11 @@ class _RequestsScreenState extends State<RequestsScreen>
 
         if (requests.isEmpty) {
           return Center(
-            child: Column(
-              mainAxisAlignment: MainAxisAlignment.center,
-              children: [
-                Icon(
-                  Icons.inbox_outlined,
-                  size: 64,
-                  color: Colors.grey.shade400,
-                ),
-                const SizedBox(height: 16),
-                Text(
-                  _searchQuery.trim().isEmpty
-                      ? 'No requests yet'
-                      : 'No matching requests found',
-                  style: TextStyle(
-                    fontSize: 16,
-                    color: Colors.grey.shade600,
-                  ),
-                ),
-              ],
+            child: EmptyStateWidget(
+              icon: Icons.inbox_outlined,
+              message: _searchQuery.trim().isEmpty
+                  ? 'No requests yet'
+                  : 'No matching requests found',
             ),
           );
         }
