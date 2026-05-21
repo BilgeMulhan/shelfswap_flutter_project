@@ -518,13 +518,13 @@ https://github.com/BilgeMulhan/ShelfSwap-CS310-Project
 ```
 
 ---
-
 ## Final Demo Video
 
 Demo video link:
 
 ```text
 https://drive.google.com/file/d/1d6EFnw2GUqK3ODKghwcNH83WRUadGHuF/view?usp=sharing
+```
 
 ---
 
@@ -575,8 +575,8 @@ The report includes:
 •	Supported the planning process of the project’s design and features.
 
 
-##Alper Kaan Gözübüyük — Learning & Research Lead
-##Contributions: - 
+## Alper Kaan Gözübüyük — Learning & Research Lead
+## Contributions: - 
 
 ## Zeynep Özeren — Presentation & Communication Lead
 ## Contributions:
